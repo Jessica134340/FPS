@@ -15,6 +15,8 @@ GameObject:
   - component: {fileID: 2827057762642578199}
   - component: {fileID: 5564006918764227752}
   - component: {fileID: 7269461358539879137}
+  - component: {fileID: -1190827175271231796}
+  - component: {fileID: 9186689006072922126}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -176,6 +178,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-1190827175271231796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598303769081940880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7ee0c38e9dc1d041a681b6741f4e0e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  target: {fileID: 0}
+  damage: 40
+--- !u!114 &9186689006072922126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598303769081940880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 636f5e39974732a4c82abf3323b6566a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+  hitPoints: 100
 --- !u!1 &3663252321004026637
 GameObject:
   m_ObjectHideFlags: 0
