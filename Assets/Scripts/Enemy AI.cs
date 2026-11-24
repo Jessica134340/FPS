@@ -7,6 +7,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] Transform target;
 
     [SerializeField] float chaseRange = 5.0f;
+
     [SerializeField] float turnSpeed = 5.0f;
 
     float distanceToTarget = Mathf.Infinity;
@@ -15,15 +16,29 @@ public class EnemyAI : MonoBehaviour
 
     NavMeshAgent nma;
 
+    EnemyHealth health;
+
     
     void Start()
     {
         nma = GetComponent<NavMeshAgent>();
+
+        health = GetComponent<EnemyHealth>();
     }
 
     
     void Update()
     {
+        if(health.isDead)
+        {
+            enabled = false;
+
+            nma.enabled = false;
+
+            return;
+        }
+
+
         distanceToTarget = Vector3.Distance(target.position, transform.position);
 
         if(isProvoked)
@@ -56,16 +71,16 @@ public class EnemyAI : MonoBehaviour
 
     private void ChaseTarget()
     {
-        GetComponent<Animator>().SetBool("attack", false);
+        GetComponentInChildren<Animator>().SetBool("attack", false);
 
-        GetComponent<Animator>().SetTrigger("run");
+        GetComponentInChildren<Animator>().SetTrigger("run");
 
         nma.SetDestination(target.position); 
     }
 
     private void AttackTarget()
     {
-        GetComponent<Animator>().SetBool("attack", true);
+        GetComponentInChildren<Animator>().SetBool("attack", true);
 
         //Temp for now to show that the enemy is attacking. 
         //print(name + " is attacking " + target.name);
@@ -80,12 +95,18 @@ public class EnemyAI : MonoBehaviour
         transform.rotation = Quaternion.Slerp(transform.rotation, lookRotation, Time.deltaTime * turnSpeed);
     }
 
+    public void OnDamageTaken()
+    {
+        isProvoked = true;
+    }
+
     void OnDrawGizmosSelected()
     {
         // Display the chase radius when selected.
         Gizmos.color = Color.red; // Choose a color. 
         Gizmos.DrawWireSphere(transform.position, chaseRange);
     }
+    
 
 
 
