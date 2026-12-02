@@ -5,9 +5,13 @@ public class GameManager : MonoBehaviour
 {
 
     public GameObject gameOverUI;
+    public GameObject impactUI;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
         
     }
 
@@ -19,6 +23,11 @@ public class GameManager : MonoBehaviour
 
     public void gameOver()
     {
+        if(impactUI != null)
+        {
+            impactUI.SetActive(false);
+        }
+
         gameOverUI.SetActive(true);
         Time.timeScale = 0f;
         Cursor.lockState = CursorLockMode.None;
@@ -27,11 +36,13 @@ public class GameManager : MonoBehaviour
 
     public void restart()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void mainMenu()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Main Menu");
     }
 

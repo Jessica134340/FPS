@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 7216259517882532513}
   - component: {fileID: 7989126867157329955}
   - component: {fileID: 8679659194540143401}
-  - component: {fileID: 6947279629898395165}
   - component: {fileID: 398632086749466534}
+  - component: {fileID: 7127595985793601608}
   m_Layer: 0
   m_Name: Shotgun Shells
   m_TagString: Untagged
@@ -570,7 +570,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3384
+  m_VersionIndex: 3411
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -660,8 +660,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3804069047247615222}
   m_Mesh: {fileID: 0}
---- !u!64 &6947279629898395165
-MeshCollider:
+--- !u!114 &398632086749466534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3804069047247615222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb62f468b1e6f344e8626643c8d497fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
+  ammoAmount: 5
+  ammoType: 0
+--- !u!135 &7127595985793601608
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -678,24 +692,9 @@ MeshCollider:
   m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
---- !u!114 &398632086749466534
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3804069047247615222}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eb62f468b1e6f344e8626643c8d497fc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
-  ammoAmount: 4
-  ammoType: 0
+  serializedVersion: 3
+  m_Radius: 50.5
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &7186776392650982519
 GameObject:
   m_ObjectHideFlags: 0
@@ -1388,7 +1387,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3384
+  m_VersionIndex: 3411
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -2043,7 +2042,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3384
+  m_VersionIndex: 3411
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
