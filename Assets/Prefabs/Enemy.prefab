@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 1426353389425933426}
   - component: {fileID: 2827057762642578199}
   - component: {fileID: 5564006918764227752}
-  - component: {fileID: -1190827175271231796}
   - component: {fileID: 9186689006072922126}
   m_Layer: 0
   m_Name: Enemy
@@ -97,19 +96,6 @@ MonoBehaviour:
   target: {fileID: 0}
   chaseRange: 3.5
   turnSpeed: 5
---- !u!114 &-1190827175271231796
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1598303769081940880}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f7ee0c38e9dc1d041a681b6741f4e0e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
-  damage: 20
 --- !u!114 &9186689006072922126
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -223,8 +209,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1776966266084158026, guid: f99bbd0754201f448b27f0c455b92b76, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1511775052431584815}
   m_SourcePrefab: {fileID: 100100000, guid: f99bbd0754201f448b27f0c455b92b76, type: 3}
+--- !u!1 &2738405009472339058 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1776966266084158026, guid: f99bbd0754201f448b27f0c455b92b76, type: 3}
+  m_PrefabInstance: {fileID: 4515361925931193912}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1511775052431584815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2738405009472339058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7ee0c38e9dc1d041a681b6741f4e0e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
+  damage: 20
 --- !u!4 &3263724845188245192 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1432951499188351216, guid: f99bbd0754201f448b27f0c455b92b76, type: 3}
