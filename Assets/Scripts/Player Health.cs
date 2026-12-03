@@ -21,6 +21,26 @@ public class PlayerHealth : MonoBehaviour
 
     }    
 
+    public void Heal(float amount)
+    {
+        health += amount;
+
+        if(health > maxHealth)
+        {
+            health = maxHealth;
+        }
+
+        if(healthBar != null)
+        {
+            healthBar.fillAmount = health / maxHealth;
+        }
+
+
+    }
+
+
+
+
     void Start()
     {
         maxHealth = health;
