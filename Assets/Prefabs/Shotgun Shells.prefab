@@ -570,7 +570,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3411
+  m_VersionIndex: 3426
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -672,7 +672,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb62f468b1e6f344e8626643c8d497fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmmoPickup
-  ammoAmount: 5
+  ammoAmount: 6
   ammoType: 0
 --- !u!135 &7127595985793601608
 SphereCollider:
@@ -739,7 +739,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.8679245, g: 0.74291444, b: 0.45443216, a: 1}
-  m_Intensity: 0.5
+  m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1387,7 +1387,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3411
+  m_VersionIndex: 3426
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -2042,7 +2042,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 3411
+  m_VersionIndex: 3426
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []

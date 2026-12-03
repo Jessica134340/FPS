@@ -6,7 +6,7 @@ public class EnemyAI : MonoBehaviour
 {
     [SerializeField] Transform target;
 
-    [SerializeField] float chaseRange = 5.0f;
+    [SerializeField] float chaseRange = 3.5f;
 
     [SerializeField] float turnSpeed = 5.0f;
 

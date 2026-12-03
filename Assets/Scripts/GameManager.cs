@@ -38,16 +38,19 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        Debug.Log("Restart");
     }
 
     public void mainMenu()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("Main Menu");
+        Debug.Log("Main Menu");
     }
 
     public void quit()
     {
         Application.Quit();
+        Debug.Log("Quit");
     }
 }
