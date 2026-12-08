@@ -16,7 +16,7 @@ public class WinItemPickup : MonoBehaviour
         Time.timeScale = 0f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-
+        FindFirstObjectByType<GameManager>().CompleteAccessFiles();
         Destroy(gameObject);
     }
 }

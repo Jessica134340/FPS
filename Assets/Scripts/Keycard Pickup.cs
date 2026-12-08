@@ -16,6 +16,7 @@ public class KeycardPickup : MonoBehaviour
         {
             inventory.hasKeycard = true;
             Debug.Log("Keycard collected");
+            FindFirstObjectByType<GameManager>().CompleteFindKeycard();
             Destroy(gameObject);
         }
     }
